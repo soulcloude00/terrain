@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "541388994958",
+    "project_id": "terra-incognita-v2-soul",
+    "storage_bucket": "terra-incognita-v2-soul.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541388994958:android:70588e0f0b4ec1bb07ccdf",
+        "android_client_info": {
+          "package_name": "com.soulcloude.terraIncognita"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC24ONZ3PnnVxms-0YUJvFz34n0WjErJ6M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
